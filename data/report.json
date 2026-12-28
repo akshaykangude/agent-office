@@ -1,10 +1,10 @@
 {
- "now": 1798451788.3784604,
+ "now": 1798452080.3901799,
  "totals": {
-  "today": 37800529,
-  "new": 6517352,
-  "reread": 31283178,
-  "week": 188827391
+  "today": 38259583,
+  "new": 6586785,
+  "reread": 31672799,
+  "week": 189288514
  },
  "answers": [],
  "people": [
@@ -128,12 +128,32 @@
    "label": "Working",
    "task": null,
    "taskTokens": null,
-   "today": 14245413,
-   "new": 2570493,
-   "week": 115255198,
-   "last": 1798451786.7933562,
+   "today": 14704467,
+   "new": 2639926,
+   "week": 115716321,
+   "last": 1798452074.1142926,
    "finished": [],
    "log": [
+    {
+     "at": 1798452069.5242655,
+     "text": "Editing a file (+2 more)"
+    },
+    {
+     "at": 1798452042.5743916,
+     "text": "Writing a file (+1 more)"
+    },
+    {
+     "at": 1798452028.1116202,
+     "text": "Reading a file (+1 more)"
+    },
+    {
+     "at": 1798452017.2341857,
+     "text": "Running a command (+1 more)"
+    },
+    {
+     "at": 1798451831.7825882,
+     "text": "Running a command"
+    },
     {
      "at": 1798451785.132819,
      "text": "Writing a file (+2 more)"
@@ -208,30 +228,6 @@
     },
     {
      "at": 1798451224.3065648,
-     "text": "Running a command (+1 more)"
-    },
-    {
-     "at": 1798451224.3088074,
-     "text": "Received a message"
-    },
-    {
-     "at": 1798451165.86856,
-     "text": "Reading a skill (+2 more)"
-    },
-    {
-     "at": 1798451156.1224148,
-     "text": "Received a message"
-    },
-    {
-     "at": 1798451156.1246457,
-     "text": "Received a message"
-    },
-    {
-     "at": 1798451129.3480206,
-     "text": "Running a command (+2 more)"
-    },
-    {
-     "at": 1798451109.9558287,
      "text": "Running a command (+1 more)"
     }
    ]

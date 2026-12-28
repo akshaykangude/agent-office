@@ -1,5 +1,5 @@
 {
- "now": 1798451788.3784604,
+ "now": 1798452080.3901799,
  "agents": [
   {
    "name": "main-chat",
@@ -58,14 +58,34 @@
    "task": null,
    "tokens": null,
    "estimate": null,
-   "today": 14245413,
-   "updated": 1798451737.2715151,
+   "today": 14704467,
+   "updated": 1798452021.3587458,
    "asks": [],
    "activity": {
     "known": true,
-    "at": 1798451786.7933562,
+    "at": 1798452074.1142926,
     "busy": true,
     "recent": [
+     {
+      "at": 1798452069.5242655,
+      "text": "Editing a file (+2 more)"
+     },
+     {
+      "at": 1798452042.5743916,
+      "text": "Writing a file (+1 more)"
+     },
+     {
+      "at": 1798452028.1116202,
+      "text": "Reading a file (+1 more)"
+     },
+     {
+      "at": 1798452017.2341857,
+      "text": "Running a command (+1 more)"
+     },
+     {
+      "at": 1798451831.7825882,
+      "text": "Running a command"
+     },
      {
       "at": 1798451785.132819,
       "text": "Writing a file (+2 more)"
@@ -73,18 +93,6 @@
      {
       "at": 1798451725.6149926,
       "text": "Writing a file (+1 more)"
-     },
-     {
-      "at": 1798451698.889147,
-      "text": "Writing a file"
-     },
-     {
-      "at": 1798451625.0654576,
-      "text": "Writing a file (+1 more)"
-     },
-     {
-      "at": 1798451571.6133673,
-      "text": "Reading a file (+4 more)"
      }
     ]
    }

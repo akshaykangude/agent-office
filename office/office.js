@@ -208,12 +208,12 @@ function answer(a, q) { // one waiting card; kept between refreshes so typed tex
   const send = async what => {
     if (what === 'change' && !t.value.trim()) { msg.textContent = 'Type the new instruction first.'; t.focus(); return; }
     row.querySelectorAll('button').forEach(b => b.disabled = true); t.readOnly = true; msg.textContent = 'Sending...';
-    try { await post('not-available', { card: q.id, answer: what, text: t.value }); delete forms[q.id]; a.tell(what === 'close' ? null : 'desk'); say(what === 'close' ? `Closed: ${q.title}. Nobody will work on it.` : `Your answer is on the card. ${title(a.name)} is going back to the desk and can continue.`); canvas.focus(); await refresh().catch(() => {}); }
+    try { await post('not-available', { card: q.id, answer: what, text: t.value }); delete forms[q.id]; a.tell(what === 'close' || what === 'done' ? null : 'desk'); say(what === 'done' ? `Done: ${q.title}. It will not start again.` : what === 'close' ? `Closed: ${q.title}. Nobody will work on it.` : `Your answer is on the card. ${title(a.name)} is going back to the desk and can continue.`); canvas.focus(); await refresh().catch(() => {}); }
     catch (e) { msg.textContent = e.message; row.querySelectorAll('button').forEach(b => b.disabled = false); t.readOnly = false; }
   };
   const shut = button('shut', 'Close the card', () => { if (shut.dataset.sure) return send('close'); shut.dataset.sure = 1; shut.textContent = q.after ? `Yes, close it and the ${q.after} waiting after it` : 'Yes, close it'; msg.textContent = 'Closing stops this work for good. Files already made are kept.'; });
-  row.append(button('yes', 'Approve', () => send('go')), button('no', 'Reject', () => send('stop')), button('new', 'Send new instruction', () => send('change')), shut);
-  const hint = el('p', 'small', 'Approve: carry on as asked. Reject: finish the card without it. Close the card: stop this work completely.');
+  row.append(button('yes', 'Approve', () => send('go')), button('no', 'Reject', () => send('stop')), button('new', 'Send new instruction', () => send('change')), button('fin', 'Already finished', () => send('done')), shut);
+  const hint = el('p', 'small', 'Approve: carry on as asked. Reject: finish the card without it. Already finished: mark it done, the agent does not start again. Close the card: stop this work completely.');
   d.append(el('h3', '', q.title), el('p', 'why', q.note || 'No reason was written on the card.'), lab, t, row, hint, msg); return forms[q.id] = d;
 }
 let rep = null;

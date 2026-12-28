@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try { if (localStorage.officeLive === '1' && !location.search.includes('saved')) location.replace('live.html'); } catch {} // this PC has the live office</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent office</title>
+<link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"./office/vendor/three/three.module.js","jsm/":"./office/vendor/jsm/"}}</script>
+<style>
+:root{--ink:#1c2429;--soft:#5b6870;--plate:#f3f5f5;--line:#d3dadc;--brand:#0c5566;--work:#1c8a4e;--wait:#c77700;--stuck:#c0352b;--idle:#7d8990;
+  font-family:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;color:var(--ink)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#cfd8dc}
+canvas#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline:none}
+canvas#view.drag{cursor:grabbing}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,canvas#view:focus-visible{outline:3px solid #2aa3bf;outline-offset:-3px}
+.plate{position:fixed;background:var(--plate);border-radius:6px;box-shadow:0 1px 2px #0004,0 6px 20px #0003}
+#roster{top:16px;right:16px;width:284px;max-height:calc(100% - 100px);overflow:auto}
+#roster h1{font-size:15px;font-weight:600;margin:0;padding:11px 14px 10px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+#roster h1 span{font-weight:400;color:var(--soft)}
+#roster ul{list-style:none;margin:0;padding:4px 0}
+#roster li button{width:100%;display:grid;grid-template-columns:22px 1fr auto;gap:0 6px;text-align:left;background:none;border:0;padding:7px 14px;align-items:baseline}
+#roster li button:hover{background:#e4eaeb}
+#roster kbd{color:var(--soft);font:inherit;font-size:13px}
+#roster b{font-weight:600;font-size:15px}
+#roster .st{font-size:13px;white-space:nowrap}
+#roster .do{grid-column:2/4;font-size:13px;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:5px}
+#file{left:16px;top:16px;width:340px;max-height:calc(100% - 110px);overflow:auto;padding:16px 18px 18px}
+#file h2{margin:0 30px 2px 0;font-size:21px;font-weight:600}
+#file .st{font-size:14px}
+#file .x{position:absolute;right:8px;top:8px;border:0;background:none;width:36px;height:36px;font-size:20px;border-radius:4px}
+#file .x:hover{background:#e0e6e8}
+#file dl{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:14px 0;font-size:14px}
+#file dt{color:var(--soft)}#file dd{margin:0;overflow-wrap:anywhere}
+#file h3{font-size:14px;font-weight:600;margin:0 0 6px}
+#file ol{list-style:none;margin:0 0 14px;padding:0;font-size:14px}
+#file li{display:grid;grid-template-columns:1fr auto;gap:10px;padding:4px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#file li span{color:var(--soft);white-space:nowrap}
+#file .go{border:0;background:var(--brand);color:#fff;border-radius:5px;padding:10px 14px;min-height:42px}
+#file .go:hover{background:#0a4654}
+#keys{left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:4px 16px;padding:8px 14px;font-size:13px;color:var(--soft);flex-wrap:wrap;align-items:center;justify-content:center;max-width:calc(100% - 32px)}
+#keys>*{padding:4px 0;margin:0;font:inherit;line-height:1.4}
+#keys button{border:0;background:none;padding:4px 0;color:var(--soft)}#keys button:hover{color:var(--ink)}
+#keys b{color:var(--ink);font-weight:600}
+#prompt{left:50%;bottom:76px;transform:translateX(-50%);padding:9px 15px;font-size:15px;background:var(--brand);color:#fff}
+#lost{left:50%;top:16px;transform:translateX(-50%);padding:9px 15px;background:var(--stuck);color:#fff;font-size:14px}
+#tags{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.tag{position:absolute;left:0;top:0;border:0;pointer-events:auto;background:var(--plate);border-left:4px solid var(--c);border-radius:4px;padding:4px 9px 5px 7px;font-size:13px;line-height:1.25;text-align:left;box-shadow:0 1px 4px #0005;white-space:nowrap;max-width:250px;will-change:transform}
+.tag b{display:block;font-weight:600;font-size:14px}.tag span{display:block;color:var(--soft);overflow:hidden;text-overflow:ellipsis}
+.st{font-variant-numeric:tabular-nums}
+#file.wide{width:min(900px,calc(100% - 332px))}@media(min-width:1100px) and (max-width:1500px){#file.wide{width:calc(100% - 580px)}}
+#file table{border-collapse:collapse;width:100%;font-size:14px}#file .scroll{overflow-x:auto;margin:12px 0}
+#file th,#file td{text-align:left;padding:7px 10px 7px 0;border-top:1px solid var(--line);vertical-align:top;font-weight:400}
+#file thead th{border-top:0;color:var(--soft);font-size:13px;white-space:nowrap}#file tfoot th,#file tfoot td{font-weight:600;border-top:2px solid var(--ink)}
+#file .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:10px}
+#file .who{border:0;background:none;padding:0;font-weight:600;text-align:left;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#9fb0b5}
+#file .task{color:var(--soft);font-size:13px;max-width:34ch}#file .more td{background:#e9eeef;padding:10px 14px}#file .more p{margin:0 0 8px}
+#file .lead{margin:6px 0 0;font-size:15px}#file .small{font-size:13px;color:var(--soft);overflow-wrap:anywhere}
+.ask{border-top:3px solid var(--wait);padding:12px 0 4px;margin-bottom:12px}.why{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;margin:0 0 10px}
+.ask .why{max-height:190px;overflow:auto}.ask label{font-size:13px;color:var(--soft)}
+.ask textarea{width:100%;font:inherit;font-size:15px;color:inherit;border:1px solid #9aa7ac;border-radius:5px;padding:8px 10px;margin:4px 0 8px;resize:vertical;background:#fff}
+.ask textarea:focus-visible{outline:3px solid #2aa3bf;outline-offset:-1px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row button,#cmd button{border:1px solid #9aa7ac;background:#fff;border-radius:5px;padding:8px 12px;min-height:42px;font-size:14px}
+.row button:hover,#cmd button:hover{border-color:var(--ink)}.row button:disabled,#cmd button:disabled{opacity:.5;cursor:default}
+.ask .yes{background:var(--work);border-color:var(--work);color:#fff}.ask .no{background:var(--stuck);border-color:var(--stuck);color:#fff}.msg{color:var(--stuck);font-size:14px;margin:8px 0 0;min-height:1.3em}
+#cmd{display:grid;gap:6px;padding:10px 14px 14px;border-top:1px solid var(--line)}#cmd button{display:flex;justify-content:space-between;text-align:left}
+#say{left:50%;bottom:76px;transform:translateX(-50%);padding:11px 16px;font-size:15px;max-width:min(560px,calc(100% - 32px));z-index:2}
+#say:not([hidden])~#prompt{bottom:150px}
+.tag.far span{display:none}.tag.far{padding:2px 7px 3px 6px}
+#load{position:fixed;inset:0;background:#e3e9ea;display:grid;place-content:center;gap:12px;text-align:center;transition:opacity .5s}
+#load p{margin:0;font-size:20px}#load progress{width:280px;accent-color:var(--brand)}
+#saved{margin:0;padding:8px 14px;font-size:13px;line-height:1.4;color:var(--soft);border-bottom:1px solid var(--line)}#saved a{color:var(--brand)}
+[hidden]{display:none!important}
+@media(max-width:760px){#roster{width:auto;left:12px;right:12px;top:auto;bottom:12px;max-height:30%}#keys{display:none}#prompt{bottom:calc(30% + 24px)}#file,#file.wide{left:12px;right:12px;top:12px;width:auto;max-height:60%}}
+@media(prefers-reduced-motion:reduce){#load{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="3D office. Use W A S D or arrow keys to walk."></canvas>
+<div id="tags"></div>
+<section id="roster" class="plate" aria-label="Team"><h1>Team <span id="count"></span></h1><p id="saved">Saved copy: <time>loading</time>. Updated once a day. <a href="live.html">Live view on Akshay's PC</a></p><ul></ul><div id="cmd"><button data-k="n" id="next" disabled><span>Nobody is waiting for you</span><kbd>N</kbd></button><button data-k="b" id="shift"><span>Everyone back to work</span><kbd>B</kbd></button><button data-k="r"><span>Call HR for the report</span><kbd>R</kbd></button></div></section>
+<section id="file" class="plate" aria-live="polite" hidden></section>
+<div id="say" class="plate" role="status" hidden></div>
+<div id="prompt" class="plate" hidden></div>
+<div id="lost" class="plate" role="alert" hidden>The saved copy could not be refreshed.</div>
+<nav id="keys" class="plate" aria-label="Controls">
+<span><b>W A S D</b> walk</span><span><b>Shift</b> hurry</span><span><b>Drag</b> look</span><span><b>1–9</b> visit</span>
+<button data-k="h"><b>H</b> my cabin</button><button data-k="c"><b>C</b> my eyes</button><button data-k="m"><b>M</b> whole floor</button></nav>
+<div id="load"><p>Opening the office</p><progress max="1" value="0" aria-label="Loading"></progress></div>
+<script type="module" src="office/office.js"></script>
+</body>
+</html>

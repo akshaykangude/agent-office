@@ -1,0 +1,380 @@
+{
+ "now": 1798451788.3784604,
+ "agents": [
+  {
+   "name": "main-chat",
+   "state": "idle",
+   "label": "Idle",
+   "task": null,
+   "tokens": null,
+   "estimate": null,
+   "today": 6554457,
+   "updated": 1798401960.0394716,
+   "asks": [],
+   "activity": {
+    "known": true,
+    "at": 1798401960.0394716,
+    "busy": false,
+    "recent": [
+     {
+      "at": 1798401960.0394716,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798400640.144875,
+      "text": "Using the browser (+1 more)"
+     },
+     {
+      "at": 1798400626.2162135,
+      "text": "Running code (+1 more)"
+     },
+     {
+      "at": 1798400616.747679,
+      "text": "Received a message"
+     },
+     {
+      "at": 1798399623.4138741,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798399620.355145,
+      "text": "Received a message"
+     },
+     {
+      "at": 1798399619.5228548,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798399612.023361,
+      "text": "Running a command"
+     }
+    ]
+   }
+  },
+  {
+   "name": "manager",
+   "state": "working",
+   "label": "Working",
+   "task": null,
+   "tokens": null,
+   "estimate": null,
+   "today": 14245413,
+   "updated": 1798451737.2715151,
+   "asks": [],
+   "activity": {
+    "known": true,
+    "at": 1798451786.7933562,
+    "busy": true,
+    "recent": [
+     {
+      "at": 1798451785.132819,
+      "text": "Writing a file (+2 more)"
+     },
+     {
+      "at": 1798451725.6149926,
+      "text": "Writing a file (+1 more)"
+     },
+     {
+      "at": 1798451698.889147,
+      "text": "Writing a file"
+     },
+     {
+      "at": 1798451625.0654576,
+      "text": "Writing a file (+1 more)"
+     },
+     {
+      "at": 1798451571.6133673,
+      "text": "Reading a file (+4 more)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "engineering",
+   "state": "idle",
+   "label": "Idle",
+   "task": null,
+   "tokens": null,
+   "estimate": null,
+   "today": 9383980,
+   "updated": 1798424689.0292292,
+   "asks": [],
+   "activity": {
+    "known": true,
+    "at": 1798424706.8440156,
+    "busy": false,
+    "recent": [
+     {
+      "at": 1798424706.8440156,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798424567.8972175,
+      "text": "Updating the board"
+     },
+     {
+      "at": 1798424353.9679768,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798423923.1687746,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798423740.685352,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798423460.3498368,
+      "text": "Running code"
+     },
+     {
+      "at": 1798423260.5533803,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798423006.4038122,
+      "text": "Editing a file"
+     }
+    ]
+   }
+  },
+  {
+   "name": "software",
+   "state": "idle",
+   "label": "Idle",
+   "task": null,
+   "tokens": null,
+   "estimate": null,
+   "today": 623078,
+   "updated": 1798446502,
+   "asks": [],
+   "activity": {
+    "known": true,
+    "at": 1798446502.6482422,
+    "busy": false,
+    "recent": [
+     {
+      "at": 1798446502.6482422,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798446485.1887662,
+      "text": "Updating the board"
+     },
+     {
+      "at": 1798446437.2465746,
+      "text": "Reading a file"
+     },
+     {
+      "at": 1798446178.981871,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798445678.9977667,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798445166.5355432,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798444906.8878505,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798444464.2947707,
+      "text": "Running a command"
+     }
+    ]
+   }
+  },
+  {
+   "name": "research-business",
+   "state": "idle",
+   "label": "Idle",
+   "task": null,
+   "tokens": null,
+   "estimate": null,
+   "today": 0,
+   "updated": 1798183113,
+   "asks": [],
+   "activity": {
+    "known": true,
+    "at": 1798182650.0732296,
+    "busy": false,
+    "recent": [
+     {
+      "at": 1798182650.0732296,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798182644.919237,
+      "text": "Updating the board"
+     },
+     {
+      "at": 1798182634.1669621,
+      "text": "Writing a file"
+     },
+     {
+      "at": 1798182609.3956084,
+      "text": "Received a message"
+     }
+    ]
+   }
+  },
+  {
+   "name": "pcb-design",
+   "state": "idle",
+   "label": "Idle",
+   "task": null,
+   "tokens": null,
+   "estimate": null,
+   "today": 0,
+   "updated": 1798186912,
+   "asks": [],
+   "activity": {
+    "known": true,
+    "at": 1798186912.0388026,
+    "busy": false,
+    "recent": [
+     {
+      "at": 1798186912.0388026,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798186895.4405289,
+      "text": "Updating the board"
+     },
+     {
+      "at": 1798186686.9876895,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798186677.2608407,
+      "text": "Updating the board (+1 more)"
+     },
+     {
+      "at": 1798186649.2853343,
+      "text": "Received a message"
+     },
+     {
+      "at": 1798186595.8045614,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798186591.1093218,
+      "text": "Updating the board"
+     },
+     {
+      "at": 1798186576.9008286,
+      "text": "Writing a file"
+     }
+    ]
+   }
+  },
+  {
+   "name": "reviewer",
+   "state": "waiting",
+   "label": "Waiting for an answer",
+   "task": "A card on the board",
+   "tokens": 2805491,
+   "estimate": [
+    150000,
+    350000
+   ],
+   "today": 6993601,
+   "updated": 1798446791,
+   "asks": [],
+   "activity": {
+    "known": true,
+    "at": 1798446791.0664418,
+    "busy": false,
+    "recent": [
+     {
+      "at": 1798446791.0664418,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798446759.0238025,
+      "text": "Updating the board"
+     },
+     {
+      "at": 1798446718.3687472,
+      "text": "Running a command (+3 more)"
+     },
+     {
+      "at": 1798446697.1478329,
+      "text": "Running a command (+1 more)"
+     },
+     {
+      "at": 1798446678.5109894,
+      "text": "Running a command (+2 more)"
+     },
+     {
+      "at": 1798446637.9630797,
+      "text": "Received a message"
+     },
+     {
+      "at": 1798437380.6385517,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798437353.0040488,
+      "text": "Reading a file"
+     }
+    ]
+   }
+  },
+  {
+   "name": "token-auditor",
+   "state": "idle",
+   "label": "Idle",
+   "task": null,
+   "tokens": null,
+   "estimate": null,
+   "today": 0,
+   "updated": 1798196656,
+   "asks": [],
+   "activity": {
+    "known": true,
+    "at": 1798196656.3402345,
+    "busy": false,
+    "recent": [
+     {
+      "at": 1798196656.3402345,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798196650.7874446,
+      "text": "Updating the board"
+     },
+     {
+      "at": 1798196614.701077,
+      "text": "Writing a file"
+     },
+     {
+      "at": 1798196535.8110726,
+      "text": "Reading a file"
+     },
+     {
+      "at": 1798196527.9139655,
+      "text": "Reading a file"
+     },
+     {
+      "at": 1798196393.7845712,
+      "text": "Running a command"
+     },
+     {
+      "at": 1798196278.716842,
+      "text": "Updating the board (+4 more)"
+     },
+     {
+      "at": 1798196200.4631808,
+      "text": "Received a message"
+     }
+    ]
+   }
+  }
+ ]
+}

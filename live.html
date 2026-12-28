@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Office: live view</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#1c2429;--soft:#5b6870;--brand:#0c5566;--line:#d3dadc;font-family:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;color:var(--ink)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#cfd8dc;padding:20px}
+main{width:min(440px,100%);background:#f3f5f5;border-radius:6px;padding:26px 28px;box-shadow:0 1px 2px #0004,0 6px 20px #0003}
+h1{margin:0 0 6px;font-size:24px;font-weight:600}
+p{margin:0 0 18px;line-height:1.45;color:var(--soft)}
+a.b{display:block;padding:12px 16px;border-radius:5px;text-decoration:none;color:inherit;border:1px solid #9aa7ac;background:#fff;margin-top:8px}
+a.b:hover{border-color:var(--ink)}a:focus-visible{outline:3px solid #2aa3bf;outline-offset:2px}
+a.main{background:var(--brand);border-color:var(--brand);color:#fff}a.main:hover{background:#0a4654}
+#help{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:14px}#help a{color:var(--brand)}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Live view</h1>
+<p id="state" role="status">This works only on Akshay's PC. Everyone else can use the saved copy.</p>
+<a class="b main" id="live" href="agentoffice:start">Open the live office</a>
+<a class="b" href="./?saved">Open the saved copy</a>
+<p id="help" hidden>Not opening? If the browser asks to open Python or to reach apps on this device, allow it. Or <a href="http://127.0.0.1:8765/office">go straight to the live office</a>.</p>
+</main>
+<script>
+// On Akshay's PC the office server answers at 127.0.0.1. After it has answered once, this browser goes straight to it.
+const site = 'http://127.0.0.1:8765/office', $ = id => document.getElementById(id);
+const up = () => fetch(site, { mode: 'no-cors', cache: 'no-store', signal: AbortSignal.timeout(2500) }).then(() => true, () => false);
+const go = () => { try { localStorage.officeLive = '1'; } catch {} location.replace(site); };
+let waiting = false, known = false; try { known = localStorage.officeLive === '1'; } catch {}
+$('live').onclick = async e => {
+  if (waiting) return e.preventDefault(); waiting = true;
+  $('state').textContent = 'Starting the live office. If the browser asks to open Python, choose Open.';
+  for (let i = 0; i < 40; i++) { if (await up()) return go(); if (i === 5) $('help').hidden = false; await new Promise(r => setTimeout(r, 700)); }
+  waiting = false; $('state').textContent = 'The live office did not answer. It works only on Akshay\'s PC.'; $('help').hidden = false;
+};
+if (known) up().then(ok => { if (ok) return go(); $('state').textContent = 'The live office is closed. Open it to see the team now.'; });
+</script>
+</body>
+</html>

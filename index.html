@@ -21,8 +21,12 @@ button:focus-visible,canvas#view:focus-visible{outline:3px solid #2aa3bf;outline
 #roster h1{font-size:15px;font-weight:600;margin:0;padding:11px 14px 10px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
 #roster h1 span{font-weight:400;color:var(--soft)}
 #roster ul{list-style:none;margin:0;padding:4px 0}
-#roster li button{width:100%;display:grid;grid-template-columns:22px 1fr auto;gap:0 6px;text-align:left;background:none;border:0;padding:7px 14px;align-items:baseline}
-#roster li button:hover{background:#e4eaeb}
+#roster li{position:relative}
+#roster li .callin{position:absolute;right:14px;bottom:3px;border:1px solid #9aa7ac;background:#fff;border-radius:5px;padding:2px 9px;min-height:26px;font-size:13px}
+#roster li .callin:hover{border-color:var(--ink)}
+#roster li button:first-child{width:100%;display:grid;grid-template-columns:22px 1fr auto;gap:0 6px;text-align:left;background:none;border:0;padding:7px 14px 14px;align-items:baseline}
+#roster li button:first-child:hover{background:#e4eaeb}
+#roster .do{padding-right:88px}
 #roster kbd{color:var(--soft);font:inherit;font-size:13px}
 #roster b{font-weight:600;font-size:15px}
 #roster .st{font-size:13px;white-space:nowrap}

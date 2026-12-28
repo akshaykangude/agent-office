@@ -7,7 +7,9 @@ A 3D office that shows Akshay's team of AI agents at work.
 It runs in your browser. There is nothing to install. The first load is large, so give it a moment.
 
 - **Walk:** W A S D or the arrow keys. Drag to look around.
-- **Visit someone:** keys 1 to 8, or click a name.
+- **Call someone to the cabin:** press **Call** beside their name. **Send back** returns them to their desk.
+- **See someone's details:** click their name.
+- **Walk over to someone:** keys 1 to 8.
 - **Team report and daily log:** press R.
 - **Whole floor:** press M.
 

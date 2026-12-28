@@ -1,10 +1,10 @@
 {
- "now": 1798452080.3901799,
+ "now": 1798459388.762865,
  "totals": {
-  "today": 38259583,
-  "new": 6586785,
-  "reread": 31672799,
-  "week": 189288514
+  "today": 47495976,
+  "new": 8314877,
+  "reread": 39181100,
+  "week": 198474558
  },
  "answers": [],
  "people": [
@@ -128,107 +128,111 @@
    "label": "Working",
    "task": null,
    "taskTokens": null,
-   "today": 14704467,
-   "new": 2639926,
-   "week": 115716321,
-   "last": 1798452074.1142926,
+   "today": 20697081,
+   "new": 3932784,
+   "week": 121658586,
+   "last": 1798459386.4750924,
    "finished": [],
    "log": [
     {
-     "at": 1798452069.5242655,
-     "text": "Editing a file (+2 more)"
+     "at": 1798459386.4750924,
+     "text": "Running a command"
     },
     {
-     "at": 1798452042.5743916,
-     "text": "Writing a file (+1 more)"
-    },
-    {
-     "at": 1798452028.1116202,
-     "text": "Reading a file (+1 more)"
-    },
-    {
-     "at": 1798452017.2341857,
+     "at": 1798459372.275976,
      "text": "Running a command (+1 more)"
     },
     {
-     "at": 1798451831.7825882,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798451785.132819,
-     "text": "Writing a file (+2 more)"
-    },
-    {
-     "at": 1798451725.6149926,
-     "text": "Writing a file (+1 more)"
-    },
-    {
-     "at": 1798451698.889147,
-     "text": "Writing a file"
-    },
-    {
-     "at": 1798451625.0654576,
-     "text": "Writing a file (+1 more)"
-    },
-    {
-     "at": 1798451571.6133673,
-     "text": "Reading a file (+4 more)"
-    },
-    {
-     "at": 1798451539.7230518,
-     "text": "Running a command (+3 more)"
-    },
-    {
-     "at": 1798451522.500225,
-     "text": "Received a message"
-    },
-    {
-     "at": 1798451392.5188391,
-     "text": "Wrote a reply"
-    },
-    {
-     "at": 1798451383.6349156,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798451376.619773,
-     "text": "Writing a file"
-    },
-    {
-     "at": 1798451370.3334925,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798451365.7407858,
-     "text": "Writing a file (+1 more)"
-    },
-    {
-     "at": 1798451353.6181862,
-     "text": "Writing a file (+1 more)"
-    },
-    {
-     "at": 1798451306.1326544,
-     "text": "Writing a file (+1 more)"
-    },
-    {
-     "at": 1798451278.1126575,
+     "at": 1798459361.5829394,
      "text": "Running a command (+2 more)"
     },
     {
-     "at": 1798451262.696029,
+     "at": 1798459356.172906,
      "text": "Received a message"
     },
     {
-     "at": 1798451262.2543218,
+     "at": 1798459326.361209,
      "text": "Wrote a reply"
     },
     {
-     "at": 1798451241.2064543,
-     "text": "Running a command (+6 more)"
+     "at": 1798459321.6759284,
+     "text": "Running a command"
     },
     {
-     "at": 1798451224.3065648,
+     "at": 1798459317.5751834,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798459306.1570754,
      "text": "Running a command (+1 more)"
+    },
+    {
+     "at": 1798459300.555256,
+     "text": "Received a message"
+    },
+    {
+     "at": 1798459300.1400366,
+     "text": "Wrote a reply"
+    },
+    {
+     "at": 1798459058.7053628,
+     "text": "Running a command (+1 more)"
+    },
+    {
+     "at": 1798459024.2024052,
+     "text": "Writing a file (+1 more)"
+    },
+    {
+     "at": 1798458994.1237843,
+     "text": "Running a command (+2 more)"
+    },
+    {
+     "at": 1798458970.3102715,
+     "text": "Running a command (+2 more)"
+    },
+    {
+     "at": 1798458937.849751,
+     "text": "Received a message"
+    },
+    {
+     "at": 1798458957.0576494,
+     "text": "Updating the board (+1 more)"
+    },
+    {
+     "at": 1798458937.849751,
+     "text": "Received a message"
+    },
+    {
+     "at": 1798459361.5829394,
+     "text": "Running a command (+2 more)"
+    },
+    {
+     "at": 1798459356.172906,
+     "text": "Received a message"
+    },
+    {
+     "at": 1798459326.361209,
+     "text": "Wrote a reply"
+    },
+    {
+     "at": 1798459321.6759284,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798459317.5751834,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798459306.1570754,
+     "text": "Running a command (+1 more)"
+    },
+    {
+     "at": 1798459300.555256,
+     "text": "Received a message"
+    },
+    {
+     "at": 1798459300.1400366,
+     "text": "Wrote a reply"
     }
    ]
   },
@@ -352,10 +356,10 @@
    "label": "Idle",
    "task": null,
    "taskTokens": null,
-   "today": 623078,
-   "new": 270937,
-   "week": 1131075,
-   "last": 1798446502.6482422,
+   "today": 1777360,
+   "new": 478588,
+   "week": 2285357,
+   "last": 1798458944.7562544,
    "finished": [
     {
      "at": 1798396903,
@@ -368,108 +372,112 @@
     {
      "at": 1798446485,
      "title": "a card on the board"
+    },
+    {
+     "at": 1798459036,
+     "title": "a card on the board"
     }
    ],
    "log": [
     {
-     "at": 1798446502.6482422,
+     "at": 1798458944.7562544,
      "text": "Wrote a reply"
     },
     {
-     "at": 1798446485.1887662,
-     "text": "Updating the board"
-    },
-    {
-     "at": 1798446437.2465746,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798446178.981871,
+     "at": 1798458914.4445148,
      "text": "Running a command"
     },
     {
-     "at": 1798445678.9977667,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798445166.5355432,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798444906.8878505,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798444464.2947707,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798444072.6655285,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798443563.1816075,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798443113.4257224,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798443072.8489141,
+     "at": 1798458914.4631886,
      "text": "Received a message"
     },
     {
-     "at": 1798441130.5222404,
-     "text": "Wrote a reply"
+     "at": 1798458890.8962576,
+     "text": "Running a command"
     },
     {
-     "at": 1798441117.1616158,
-     "text": "Updating the board"
+     "at": 1798458890.9151576,
+     "text": "Received a message"
     },
     {
-     "at": 1798441088.0299852,
+     "at": 1798458838.3951511,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798458822.91869,
      "text": "Reading a file"
     },
     {
-     "at": 1798441073.3123047,
+     "at": 1798458798.0297866,
+     "text": "Editing a file"
+    },
+    {
+     "at": 1798458777.3534331,
+     "text": "Editing a file"
+    },
+    {
+     "at": 1798458718.1303434,
+     "text": "Updating the board (+3 more)"
+    },
+    {
+     "at": 1798458695.8855577,
      "text": "Running a command"
     },
     {
-     "at": 1798440826.4634202,
+     "at": 1798458685.8145773,
+     "text": "Running code"
+    },
+    {
+     "at": 1798458613.1061494,
+     "text": "Received a message"
+    },
+    {
+     "at": 1798457517.3134646,
+     "text": "Wrote a reply"
+    },
+    {
+     "at": 1798457457.160934,
+     "text": "Updating the board"
+    },
+    {
+     "at": 1798457448.2726367,
+     "text": "Updating the board"
+    },
+    {
+     "at": 1798457437.1601017,
+     "text": "Updating the board"
+    },
+    {
+     "at": 1798457402.0151324,
      "text": "Running a command"
     },
     {
-     "at": 1798440482.7713933,
+     "at": 1798457388.9586322,
      "text": "Running a command"
     },
     {
-     "at": 1798440128.4162402,
+     "at": 1798457388.9776156,
+     "text": "Received a message"
+    },
+    {
+     "at": 1798457363.881936,
+     "text": "Reading a file"
+    },
+    {
+     "at": 1798457344.2695668,
+     "text": "Editing a file"
+    },
+    {
+     "at": 1798457210.8213193,
+     "text": "Reading a file (+1 more)"
+    },
+    {
+     "at": 1798457183.4300098,
      "text": "Running a command"
     },
     {
-     "at": 1798439883.1719048,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798439612.4688349,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798439179.7183592,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798438916.3310347,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798438636.730558,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798438371.3619761,
-     "text": "Running a command"
+     "at": 1798457183.4520833,
+     "text": "Received a message"
     }
    ]
   },
@@ -501,123 +509,131 @@
   },
   {
    "name": "reviewer",
-   "state": "waiting",
-   "label": "Waiting for an answer",
-   "task": "A card on the board",
-   "taskTokens": 2805491,
-   "today": 6993601,
-   "new": 831571,
-   "week": 11904112,
-   "last": 1798446791.0664418,
+   "state": "idle",
+   "label": "Idle",
+   "task": null,
+   "taskTokens": null,
+   "today": 9083098,
+   "new": 1059154,
+   "week": 13993609,
+   "last": 1798459350.5276449,
    "finished": [
     {
      "at": 1798426868,
      "title": "a card on the board"
     },
     {
+     "at": 1798454710,
+     "title": "a card on the board"
+    },
+    {
      "at": 1798446759,
+     "title": "a card on the board"
+    },
+    {
+     "at": 1798459342,
      "title": "a card on the board"
     }
    ],
    "log": [
     {
-     "at": 1798446791.0664418,
+     "at": 1798459350.5276449,
      "text": "Wrote a reply"
     },
     {
-     "at": 1798446759.0238025,
+     "at": 1798459342.7122188,
      "text": "Updating the board"
     },
     {
-     "at": 1798446718.3687472,
-     "text": "Running a command (+3 more)"
-    },
-    {
-     "at": 1798446697.1478329,
+     "at": 1798459241.1973598,
      "text": "Running a command (+1 more)"
     },
     {
-     "at": 1798446678.5109894,
+     "at": 1798459129.7507727,
      "text": "Running a command (+2 more)"
     },
     {
-     "at": 1798446637.9630797,
+     "at": 1798459103.5812137,
+     "text": "Running code (+2 more)"
+    },
+    {
+     "at": 1798458977.6710463,
      "text": "Received a message"
     },
     {
-     "at": 1798437380.6385517,
+     "at": 1798454801.4987779,
      "text": "Wrote a reply"
     },
     {
-     "at": 1798437353.0040488,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437313.1979434,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798437300.4296455,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437255.7355392,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437249.6213496,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437236.3652518,
-     "text": "Running a command"
-    },
-    {
-     "at": 1798437227.3118732,
-     "text": "Reading a file (+1 more)"
-    },
-    {
-     "at": 1798437208.2210295,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437196.1334815,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437189.6736605,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437184.189839,
-     "text": "Wrote a reply"
-    },
-    {
-     "at": 1798437170.1491401,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437164.1945813,
-     "text": "Reading a file"
-    },
-    {
-     "at": 1798437158.4162548,
+     "at": 1798454710.5548465,
      "text": "Updating the board"
     },
     {
-     "at": 1798437137.7391226,
-     "text": "Running code"
+     "at": 1798454561.6064653,
+     "text": "Reading a file"
     },
     {
-     "at": 1798437106.2099662,
-     "text": "Received a message"
+     "at": 1798454478.1536279,
+     "text": "Reading a file"
     },
     {
-     "at": 1798437044.157594,
+     "at": 1798454463.538623,
      "text": "Running a command"
     },
     {
-     "at": 1798436905.34219,
+     "at": 1798454335.8816721,
+     "text": "Running code"
+    },
+    {
+     "at": 1798454250.5111713,
+     "text": "Running a command (+1 more)"
+    },
+    {
+     "at": 1798454183.6967938,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454165.981261,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454153.7663262,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454134.3828034,
+     "text": "Reading a file (+1 more)"
+    },
+    {
+     "at": 1798454113.5634809,
+     "text": "Reading a file (+1 more)"
+    },
+    {
+     "at": 1798454096.7091484,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454083.7154949,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454062.9686716,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454050.9188795,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454037.6600044,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454019.5057406,
+     "text": "Running a command"
+    },
+    {
+     "at": 1798454000.061477,
      "text": "Running a command"
     }
    ]

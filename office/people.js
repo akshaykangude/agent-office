@@ -52,7 +52,7 @@ export class Person {
   static async load(cast) {
     const base = `office/people/${cast}/`, p = new Person();
     const [fbx, bc, bn, hc, hn, oc] = await Promise.all([new FBXLoader(quiet).loadAsync(base + 'model.fbx'), tex(base + 'body_color.jpg', 1), tex(base + 'body_normal.jpg'),
-      tex(base + 'head_color.jpg', 1), tex(base + 'head_normal.jpg'), tex(base + 'opacity_color.webp', 1).catch(() => null)]), gc = cast === 'Business_Female_02' ? await tex(base + 'glasses_opacity_color.webp', 1) : null; // the only one with glasses
+      tex(base + 'head_color.jpg', 1), tex(base + 'head_normal.jpg'), /^(Business_Male_06|Male_Adult_14|Male_Adult_16)$/.test(cast) ? null : tex(base + 'opacity_color.webp', 1).catch(() => null)]), gc = cast === 'Business_Female_02' ? await tex(base + 'glasses_opacity_color.webp', 1) : null; // the only one with glasses
     const body = new THREE.MeshStandardMaterial({ map: bc, normalMap: bn, roughness: .82 });
     const head = new THREE.MeshStandardMaterial({ map: hc, normalMap: hn, roughness: .58 });
     const hair = new THREE.MeshStandardMaterial({ map: oc, roughness: .7, alphaTest: .35, side: THREE.DoubleSide, visible: !!oc });

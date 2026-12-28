@@ -46,7 +46,7 @@ class Agent {
   get state() { return this.info?.state || 'idle'; }
   tell(order) { // the boss's order: 'desk', 'cabin', or null to follow the real status
     if (order === 'cabin' && this.order !== 'cabin') { this.slot = 0; if (this !== hr) do this.slot++; while (crew.some(a => a !== this && a.order === 'cabin' && a.slot === this.slot)); }
-    this.order = order; if (this.path) { this.path = null; this.key = null; this.mode = 'stand'; }
+    this.order = order; if (this.path) { this.path = null; this.key = null; this.mode = 'stand'; } calls();
   }
   want() { // the boss's order first, then where the real status puts this person
     if (this.order === 'cabin') return { key: 'cabin', ...world.cabin[this.slot % world.cabin.length], act: 'idle' };
@@ -88,7 +88,10 @@ class Agent {
   }
   arrive() {
     if (this.goal.seat) { this.mode = 'sit'; this.p.root.position.set(this.desk.x, 0, this.desk.z); this.p.yaw = this.desk.yaw; this.p.play('sit', .3); this.hold = 6; } else this.mode = 'stand';
-    if (this.goal.key === 'cabin') { if (this === hr) report(); else show(this.name); }
+    if (this.goal.key === 'cabin') {
+      if (all().some(a => a !== this && a.name === open && a.order === 'cabin' && !a.path)) say(this === hr ? 'HR is in your cabin. Press R for the report.' : `${title(this.name)} is in your cabin. Click the name to talk.`);
+      else if (this === hr) report(); else show(this.name);
+    }
   }
 }
 
@@ -161,7 +164,7 @@ function press(k) {
   else if (/^[1-9]$/.test(k)) { const a = k === '9' ? hr : crew[k - 1]; if (a) visit(a); }
 }
 function callIn(a) { // to the boss's cabin
-  const p = boss.p.pos; if (!boss.sit && !(p.x < -6.2 && p.z < -2.2)) press('h'); watch = null;
+  if (!boss.sit) press('h'); watch = null; // standing in the doorway would block whoever is coming
   if (a.order === 'cabin' && !a.path) { if (a === hr) report(); else show(a.name); return; }
   a.tell('cabin'); say(a === hr ? 'HR is coming with the report.' : `${title(a.name)} is coming to your cabin.`);
 }
@@ -258,8 +261,12 @@ function panel() {
     button('call', here ? 'Back to your desk' : 'Call to my cabin', () => { if (here) { a.tell('desk'); panel(); } else callIn(a); canvas.focus(); }), button('walk', 'Walk over', () => { visit(a); canvas.focus(); })); kids.push(row2);
   const had = f.contains(document.activeElement) ? document.activeElement.className : null; f.replaceChildren(...kids); if (had) f.querySelector('.' + had)?.focus();
 }
+function calls() { // Call or Send back, beside each name in the list
+  document.querySelectorAll('#roster .callin').forEach((b, i) => { const a = crew[i], here = a.order === 'cabin'; b.textContent = here ? 'Send back' : 'Call'; b.setAttribute('aria-label', here ? `Send ${title(a.name)} back to their desk` : `Call ${title(a.name)} to my cabin`); });
+}
 function roster() {
-  const ul = $('#roster ul'); if (!ul.children.length) crew.forEach((a, i) => { const li = el('li'), b = el('button'); b.append(el('kbd', '', i + 1), el('b', '', title(a.name)), el('span', 'st'), el('span', 'do')); b.onclick = () => { visit(a); show(a.name); canvas.focus(); }; li.append(b); ul.append(li); });
+  const ul = $('#roster ul'); if (!ul.children.length) crew.forEach((a, i) => { const li = el('li'), b = el('button'); b.append(el('kbd', '', i + 1), el('b', '', title(a.name)), el('span', 'st'), el('span', 'do')); b.onclick = () => { show(a.name); canvas.focus(); };
+    li.append(b, button('callin', 'Call', () => { if (a.order === 'cabin') a.tell('desk'); else callIn(a); if (open === a.name) panel(); canvas.focus(); })); ul.append(li); }); calls();
   crew.forEach((a, i) => { const li = ul.children[i], s = li.querySelector('.st'); s.textContent = a.info?.label.replace(/ \(.*/, '') || 'Unknown'; s.style.setProperty('--c', INK[a.state]); li.querySelector('.do').textContent = doingNow(a); });
   const n = crew.filter(a => a.state === 'working').length, w = crew.filter(a => a.state === 'waiting').length; $('#count').textContent = `${n} working${w ? `, ${w} waiting for you` : ''}`;
   const asks = crew.filter(a => a.info?.asks?.length).length; $('#next').firstChild.textContent = asks ? `Call in who is waiting (${asks})` : 'Nobody is waiting for you'; $('#next').disabled = !asks;

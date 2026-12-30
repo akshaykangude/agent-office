@@ -1,101 +1,101 @@
 {
- "now": 1798461038.109326,
+ "now": 1798607447.7047577,
  "agents": [
   {
    "name": "main-chat",
-   "state": "idle",
-   "label": "Idle",
+   "state": "working",
+   "label": "Working",
    "task": null,
    "tokens": null,
    "estimate": null,
-   "today": 6554457,
-   "updated": 1798401960.0394716,
+   "today": 0,
+   "updated": 1798607443.9071107,
    "asks": [],
    "activity": {
     "known": true,
-    "at": 1798401960.0394716,
-    "busy": false,
+    "at": 1798607443.9071107,
+    "busy": true,
     "recent": [
      {
-      "at": 1798401960.0394716,
+      "at": 1798607443.9071107,
+      "text": "Received a message"
+     },
+     {
+      "at": 1798519001.4272907,
       "text": "Wrote a reply"
      },
      {
-      "at": 1798400640.144875,
-      "text": "Using the browser (+1 more)"
+      "at": 1798479038.2761395,
+      "text": "Received a message"
      },
      {
-      "at": 1798400626.2162135,
+      "at": 1798462885.1692142,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798462880.584056,
+      "text": "Received a message"
+     },
+     {
+      "at": 1798462855.9585092,
+      "text": "Running a command (+1 more)"
+     },
+     {
+      "at": 1798462847.0561655,
       "text": "Running code (+1 more)"
      },
      {
-      "at": 1798400616.747679,
+      "at": 1798462839.927128,
       "text": "Received a message"
-     },
-     {
-      "at": 1798399623.4138741,
-      "text": "Wrote a reply"
-     },
-     {
-      "at": 1798399620.355145,
-      "text": "Received a message"
-     },
-     {
-      "at": 1798399619.5228548,
-      "text": "Wrote a reply"
-     },
-     {
-      "at": 1798399612.023361,
-      "text": "Running a command"
      }
     ]
    }
   },
   {
    "name": "manager",
-   "state": "working",
-   "label": "Working",
+   "state": "idle",
+   "label": "Idle",
    "task": null,
    "tokens": null,
    "estimate": null,
-   "today": 22721970,
-   "updated": 1798461015.6992772,
+   "today": 0,
+   "updated": 1798462673.531036,
    "asks": [],
    "activity": {
     "known": true,
-    "at": 1798461036.1576154,
-    "busy": true,
+    "at": 1798462688.3122582,
+    "busy": false,
     "recent": [
      {
-      "at": 1798461036.1576154,
+      "at": 1798462688.3122582,
+      "text": "Wrote a reply"
+     },
+     {
+      "at": 1798462671.8860202,
       "text": "Running a command (+1 more)"
      },
      {
-      "at": 1798461023.843725,
-      "text": "Running a command (+4 more)"
+      "at": 1798462600.8318703,
+      "text": "Updating a skill (+1 more)"
      },
      {
-      "at": 1798461006.2066615,
-      "text": "Running a command (+1 more)"
+      "at": 1798462539.8147361,
+      "text": "Running a command"
      },
      {
-      "at": 1798460708.3283067,
+      "at": 1798462515.9186695,
       "text": "Writing a file (+1 more)"
      },
      {
-      "at": 1798460611.9588625,
-      "text": "Running a command"
+      "at": 1798462391.5546927,
+      "text": "Running a command (+1 more)"
      },
      {
-      "at": 1798460591.2138624,
-      "text": "Running a command"
+      "at": 1798462355.51503,
+      "text": "Running a command (+1 more)"
      },
      {
-      "at": 1798460448.5558639,
-      "text": "Using a tool"
-     },
-     {
-      "at": 1798460446.2263534,
+      "at": 1798462318.3126943,
       "text": "Running a command (+1 more)"
      }
     ]
@@ -108,7 +108,7 @@
    "task": null,
    "tokens": null,
    "estimate": null,
-   "today": 9383980,
+   "today": 0,
    "updated": 1798424689.0292292,
    "asks": [],
    "activity": {
@@ -158,7 +158,7 @@
    "task": null,
    "tokens": null,
    "estimate": null,
-   "today": 1881229,
+   "today": 0,
    "updated": 1798460713,
    "asks": [],
    "activity": {
@@ -292,7 +292,7 @@
    "task": null,
    "tokens": null,
    "estimate": null,
-   "today": 9285156,
+   "today": 0,
    "updated": 1798460987,
    "asks": [],
    "activity": {

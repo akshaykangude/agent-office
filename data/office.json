@@ -1,5 +1,5 @@
 {
- "now": 1798607447.7047577,
+ "now": 1798780641.6078367,
  "agents": [
   {
    "name": "main-chat",
@@ -9,44 +9,44 @@
    "tokens": null,
    "estimate": null,
    "today": 0,
-   "updated": 1798607443.9071107,
+   "updated": 1798780639.3086753,
    "asks": [],
    "activity": {
     "known": true,
-    "at": 1798607443.9071107,
+    "at": 1798780639.3086753,
     "busy": true,
     "recent": [
      {
-      "at": 1798607443.9071107,
+      "at": 1798780639.3086753,
       "text": "Received a message"
      },
      {
-      "at": 1798519001.4272907,
+      "at": 1798607867.7129695,
       "text": "Wrote a reply"
      },
      {
-      "at": 1798479038.2761395,
-      "text": "Received a message"
+      "at": 1798607854.8037772,
+      "text": "Using a tool"
      },
      {
-      "at": 1798462885.1692142,
-      "text": "Wrote a reply"
+      "at": 1798607746.2983687,
+      "text": "Using a tool"
      },
      {
-      "at": 1798462880.584056,
-      "text": "Received a message"
+      "at": 1798607718.9829197,
+      "text": "Using a tool"
      },
      {
-      "at": 1798462855.9585092,
-      "text": "Running a command (+1 more)"
+      "at": 1798607689.5584226,
+      "text": "Running a command"
      },
      {
-      "at": 1798462847.0561655,
-      "text": "Running code (+1 more)"
+      "at": 1798607670.3115819,
+      "text": "Running a command"
      },
      {
-      "at": 1798462839.927128,
-      "text": "Received a message"
+      "at": 1798607566.0274491,
+      "text": "Running a command"
      }
     ]
    }

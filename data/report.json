@@ -1,10 +1,10 @@
 {
- "now": 1798607447.7047577,
+ "now": 1798780641.6078367,
  "totals": {
   "today": 0,
   "new": 0,
   "reread": 0,
-  "week": 203559272
+  "week": 176133032
  },
  "answers": [],
  "people": [
@@ -16,12 +16,12 @@
    "taskTokens": null,
    "today": 0,
    "new": 0,
-   "week": 49927709,
-   "last": 1798607443.9071107,
+   "week": 40088753,
+   "last": 1798780639.3086753,
    "finished": [],
    "log": [
     {
-     "at": 1798607443.9071107,
+     "at": 1798780639.3086753,
      "text": "Received a message"
     }
    ]
@@ -34,7 +34,7 @@
    "taskTokens": null,
    "today": 0,
    "new": 0,
-   "week": 126277881,
+   "week": 111435436,
    "last": 1798462688.3122582,
    "finished": [],
    "log": []
@@ -47,7 +47,7 @@
    "taskTokens": null,
    "today": 0,
    "new": 0,
-   "week": 10127859,
+   "week": 9396057,
    "last": 1798424706.8440156,
    "finished": [],
    "log": []
@@ -60,7 +60,7 @@
    "taskTokens": null,
    "today": 0,
    "new": 0,
-   "week": 2389226,
+   "week": 1881229,
    "last": 1798460581.3594167,
    "finished": [],
    "log": []
@@ -73,7 +73,7 @@
    "taskTokens": null,
    "today": 0,
    "new": 0,
-   "week": 55966,
+   "week": 0,
    "last": 1798182650.0732296,
    "finished": [],
    "log": []
@@ -86,7 +86,7 @@
    "taskTokens": null,
    "today": 0,
    "new": 0,
-   "week": 316676,
+   "week": 0,
    "last": 1798186912.0388026,
    "finished": [],
    "log": []
@@ -99,7 +99,7 @@
    "taskTokens": null,
    "today": 0,
    "new": 0,
-   "week": 14195667,
+   "week": 13331557,
    "last": 1798460987.4787931,
    "finished": [],
    "log": []
@@ -112,7 +112,7 @@
    "taskTokens": null,
    "today": 0,
    "new": 0,
-   "week": 268288,
+   "week": 0,
    "last": 1798196656.3402345,
    "finished": [],
    "log": []
